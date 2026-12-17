@@ -7,7 +7,7 @@
 # Changes
 - 📈 Update UV to v3, uses eproxy/baremux.
 - 🔧 Improved tabs.js, more optimized, better handling.
-- 💻 Rewrote tabs.js code from scratch for optimizations.
+- 💻 Rewrote tabs.js codeom scratch for optimizations.
 - 🌐 Favicon Updates when a new URL is pressed.
 - ⏳ Neat Loading Screen
 - 🚀 Improved Load Times. Overall Site & Proxy
@@ -40,5 +40,4 @@
 - [Ultraviolet](https://github.com/titaniumnetwork-dev/Ultraviolet)｜Proxy
 - [Dynamic](https://github.com/NebulaServices/Dynamic)｜Proxy
 
-# [Join the Discord](https://discord.gg/goshadow)
-
+gg
